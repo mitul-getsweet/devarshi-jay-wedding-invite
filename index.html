@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devarshi and Jay wedding</title>
+<meta name="claude:search" content="A luxury digital wedding invitation website in burgundy satin, ivory and gold. Guests tap a gold seal on a gathered burgundy satin cover embroidered with roses, the satin parts with a glow of light and soft shehnai music, revealing a white marble palace with a crystal chandelier, velvet curtains, a fountain and doves, with the couple's names in gold. Then an ivory card in an ornate gold frame with roses, where guests scratch gold to reveal the date, the venue, a full-screen scene for each celebration, hotel and FAQ details, a dress code with colour swatches, the seven vows in Gujarati and English, and an RSVP card pulled from a satin envelope that replies on WhatsApp. Like a premium e-invite, satin envelope wedding website or royal burgundy invitation card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Hind+Vadodara:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/a_cover.jpg">
+<link rel="preload" as="image" href="img/a_hero.jpg">
+<style>
+:root{--bd:#5c0f20;--bd2:#7a1a2e;--bd3:#360712;--gold:#c9a25a;--gold2:#e8d3a2;--ivory:#fbf4ea;--ink:#3d2626;--muted:#7a6464;--line:rgba(201,162,90,.55)}
+*{box-sizing:border-box;min-width:0}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;color-scheme:light;background:var(--ivory);color:var(--ink);font:500 19px/1.6 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-weight:400;margin:0;line-height:1.05}
+p{margin:0 0 12px}
+a{color:var(--bd)}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer}
+.gu{font-family:"Hind Vadodara",sans-serif}
+.script{font-family:"Pinyon Script",cursive;font-weight:400}
+.band{position:relative;isolation:isolate;padding-block:clamp(64px,10vw,120px);padding-left:max(6vw,18px,env(safe-area-inset-left,0px));padding-right:max(6vw,18px,env(safe-area-inset-right,0px));overflow:hidden;text-align:center}
+.band>.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.satin{color:var(--ivory)}
+.satin::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(40,5,14,.3)}
+.ivory{background:var(--ivory) url(img/ivory.jpg) center/cover}
+.ph{display:inline-block;border:1.5px dashed var(--gold);border-radius:6px;padding:0 .35em;color:inherit}
+.draft{position:fixed;z-index:40;left:50%;top:max(10px,env(safe-area-inset-top,0px));transform:translateX(-50%);background:rgba(54,7,18,.9);border:1px solid var(--line);color:var(--gold2);font:400 13px Jost,sans-serif;padding:5px 14px;border-radius:999px;white-space:nowrap;max-width:calc(100vw - 24px);overflow:hidden;text-overflow:ellipsis}
+.mv{will-change:transform}
+.orn{display:block;width:min(170px,50%);height:18px;margin:6px auto 14px;color:var(--gold)}
+.h2s{font:400 clamp(50px,12vw,76px)/1.05 "Pinyon Script",cursive;color:var(--bd)}
+.satin .h2s{color:var(--gold2)}
+.capsT{font:400 clamp(17px,4.6vw,22px)/1.3 Cinzel,serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin:0 0 6px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;border:0;background:var(--bd);color:var(--ivory);font:500 17px "Cormorant Garamond",serif;text-decoration:none;box-shadow:0 4px 12px rgba(92,15,32,.25)}
+.pill svg{width:16px;height:16px}
+.pill.o{background:transparent;color:var(--bd);border:1px solid var(--bd);box-shadow:none}
+.pill.off{background:transparent;color:var(--muted);border:1px dashed var(--muted);box-shadow:none}
+.pill:focus-visible,.seal:focus-visible,.bar button:focus-visible,.bar a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.art{position:absolute;left:50%;top:50%;width:max(100vw,56.25svh);aspect-ratio:9/16;translate:-50% -50%;container-type:inline-size}
+.art>img{position:absolute;inset:0;width:100%;height:100%}
+
+/* ---------- 1. satin cover, then the palace ---------- */
+.intro{position:relative;height:100vh;height:100svh;overflow:hidden;background:var(--bd3)}
+.hero{position:absolute;inset:0;overflow:hidden}
+.heroArt{will-change:transform}
+.hnames{position:absolute;left:8%;right:8%;top:22.5%;height:30%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.hnames .n{font:400 13cqw/1 Cinzel,serif;letter-spacing:.03em;text-transform:uppercase;background:linear-gradient(180deg,#e6c47c 0%,#b8893e 48%,#8c6024 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 rgba(255,255,255,.9)) drop-shadow(0 2px 8px rgba(255,255,255,.8))}
+.hnames .amp{font:400 10cqw/.8 "Pinyon Script",cursive;color:#a8803c;margin:.5cqw 0 1cqw}
+.hnames .rule{width:34cqw;height:3.6cqw;color:#b8893e;margin:2cqw 0 1.2cqw}
+.hnames .d{font:400 4.2cqw/1.2 Cinzel,serif;letter-spacing:.12em;text-transform:uppercase;color:#5c3a28;text-shadow:0 0 8px rgba(255,255,255,.9)}
+.cover{position:absolute;inset:0;z-index:5;display:none}
+.anim .cover{display:block}
+.half{position:absolute;inset:0;overflow:hidden;will-change:transform}
+.half.l{clip-path:inset(0 50% 0 0)}
+.half.r{clip-path:inset(0 0 0 50%)}
+.half.l::after,.half.r::after{content:"";position:absolute;top:0;bottom:0;width:18px;opacity:0;transition:opacity .2s}
+.sealWrap{position:absolute;left:50%;top:51%;translate:-50% -50%;display:flex;flex-direction:column;align-items:center;will-change:transform;z-index:2}
+.seal{width:27cqw;height:33cqw;border:0;padding:0;background:none;position:relative;display:grid;place-items:center}
+.seal svg{position:absolute;inset:0;width:100%;height:100%}
+.seal .mono{position:relative;font:400 10cqw/1 "Pinyon Script",cursive;color:var(--bd);margin-top:1cqw;text-shadow:0 1px 0 rgba(255,255,255,.8)}
+.tapTxt{margin:4cqw 0 0;font:400 3.2cqw Cinzel,serif;letter-spacing:.34em;color:#f3e2c0;text-shadow:0 1px 6px rgba(0,0,0,.7);display:flex;flex-direction:column;align-items:center}
+.tapTxt::before{content:"";width:2.2cqw;height:2.2cqw;border-left:1.5px solid #f3e2c0;border-top:1.5px solid #f3e2c0;rotate:45deg;margin-bottom:2cqw}
+@media(prefers-reduced-motion:no-preference){.anim .seal{animation:pulse 2.4s ease-in-out infinite}.anim .tapTxt::before{animation:nudge 1.6s ease-in-out infinite}}
+@keyframes pulse{50%{transform:scale(1.05)}}
+@keyframes nudge{50%{translate:0 -4px}}
+.glow{position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 50% 50%,rgba(255,250,238,1),rgba(255,240,210,.7) 30%,rgba(255,240,210,0) 70%)}
+
+.pull{position:relative;display:flex;flex-direction:column;align-items:center;margin-top:-1cqw;touch-action:none;cursor:grab;padding:0 6cqw;will-change:transform}
+.pull svg{width:7cqw;height:22cqw;overflow:visible}
+.anim .pull .tas{animation:swing 2.6s ease-in-out infinite;transform-origin:50% 0;transform-box:fill-box}
+@keyframes swing{50%{rotate:6deg}}
+.skip{position:absolute;z-index:7;right:max(16px,4vw);bottom:max(18px,3svh);min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(243,226,192,.7);background:rgba(54,7,18,.55);color:#f3e2c0;font:italic 500 16px "Cormorant Garamond",serif;display:none}
+.anim .skip{display:inline-flex;align-items:center}
+
+/* ---------- 2. welcome card ---------- */
+.welcome{padding:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:var(--bd3) url(img/satin.jpg) center/cover}
+.wcard{position:relative;width:min(100vw,56.25svh,560px);aspect-ratio:9/16;container-type:inline-size}
+.wcard>img{position:absolute;inset:0;width:100%;height:100%}
+.wtext{position:absolute;left:15%;right:15%;top:21%;bottom:18%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--ink)}
+.wtext h2{font:400 14cqw/1 "Pinyon Script",cursive;color:var(--bd)}
+.wtext .orn{width:34cqw;height:3.6cqw;margin:1.5cqw auto 2.5cqw}
+.wtext p{font-size:4.3cqw;line-height:1.45;margin:0 0 2cqw}
+.wtext h3{font:400 11cqw/1 "Pinyon Script",cursive;color:var(--bd);margin:2cqw 0 1cqw}
+.scratch{position:relative;width:60cqw;height:21cqw;margin:1cqw auto;overflow:hidden;background:#fffaf2;border:1px solid var(--gold)}
+.scratch .under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.scratch .under b{font:400 5.6cqw/1.15 Cinzel,serif;letter-spacing:.06em;color:var(--bd);text-transform:uppercase}
+.scratch .under span{font:400 3.4cqw Cinzel,serif;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.scratchHelp{font-size:3.6cqw!important;color:var(--muted);margin:1cqw 0 0!important}
+.linkBtn{background:none;border:0;color:var(--bd);text-decoration:underline;padding:2cqw 1cqw;font-size:3.6cqw}
+
+/* ---------- save the date ---------- */
+.mix{font:500 clamp(36px,9.5vw,54px)/1.1 "Cormorant Garamond",serif;color:var(--bd)}
+.mix .script{font-size:1.28em;color:var(--bd2)}
+.cal{position:relative;width:min(340px,88vw);margin:60px auto 16px;padding:54px 22px 22px;background:#fffaf2;border-radius:170px 170px 6px 6px;box-shadow:0 14px 34px rgba(92,15,32,.16),inset 0 0 0 6px #fffaf2,inset 0 0 0 7px var(--gold)}
+.cal .medal2{position:absolute;left:50%;top:0;translate:-50% -50%;width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#9a2a44,var(--bd) 70%);box-shadow:0 0 0 3px #fffaf2,0 0 0 4px var(--gold),0 8px 18px rgba(92,15,32,.3);display:grid;place-items:center;font:400 28px "Pinyon Script",cursive;color:#f3e2c0}
+.cal .mon{font:400 clamp(38px,10vw,50px)/1 "Pinyon Script",cursive;color:var(--bd);margin-bottom:10px}
+.cal .mon span{font:400 18px "Cormorant Garamond",serif;color:var(--muted);margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px 0;font-size:17px}
+.grid .wd{font:400 11px Cinzel,serif;letter-spacing:.06em;color:var(--muted)}
+.grid span{position:relative;display:grid;place-items:center;height:32px}
+.grid .hit{color:var(--bd);font-weight:600}
+.grid .hit svg{position:absolute;left:50%;top:50%;width:46px;height:44px;translate:-50% -50%;overflow:visible}
+.cal .day{margin:14px 0 0;font-style:italic;color:var(--bd)}
+.addcal{display:inline-block;margin-top:6px;font-size:17px;color:var(--bd);text-underline-offset:4px}
+
+/* ---------- 3. couple photo ---------- */
+.couple{background:var(--bd3) url(img/satin.jpg) center/cover}
+.cphoto{position:relative;width:min(78vw,380px);aspect-ratio:4/5;margin:0 auto;padding:10px;background:linear-gradient(135deg,#f1d79a,#b8893e 45%,#f3dfa9 60%,#9a7030);box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.cphoto .in{position:relative;width:100%;height:100%;background:rgba(251,244,234,.08);border:1px solid rgba(255,240,210,.6);display:grid;place-items:center;color:var(--gold2);font-size:17px;padding:10px;overflow:hidden;background-color:var(--bd)}
+.cphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.couple .cap{margin-top:22px;font:400 clamp(40px,10vw,60px) "Pinyon Script",cursive;color:var(--gold2)}
+
+.hang{display:flex;justify-content:center;align-items:flex-start;gap:clamp(8px,3vw,22px);margin:0 auto;max-width:760px;padding-top:10px}
+.frame2{position:relative;flex:0 0 auto;width:min(27vw,200px);transform-origin:50% -34px;will-change:transform}
+.frame2.big{width:min(38vw,280px)}
+.frame2::before{content:"";position:absolute;left:50%;top:-34px;width:1px;height:34px;background:linear-gradient(#e8d3a2,#b8893e)}
+.frame2::after{content:"";position:absolute;left:50%;top:-40px;width:10px;height:10px;translate:-50% 0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff7e0,#c9a25a 60%,#8a6228)}
+.frame2 .fr{aspect-ratio:3/4;border-radius:999px 999px 6px 6px;padding:6px;background:linear-gradient(135deg,#f1d79a,#b8893e 45%,#f3dfa9 60%,#9a7030);box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.frame2 .fr div{position:relative;width:100%;height:100%;border-radius:999px 999px 3px 3px;overflow:hidden;background:var(--bd);display:grid;place-items:center;color:var(--gold2);font-size:14px;padding:8px;text-align:center}
+.frame2 .fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame2 p{margin:10px 0 0;font-style:italic;color:var(--gold2);font-size:16px}
+.frame2.side{margin-top:30px}
+@media(prefers-reduced-motion:no-preference){.anim .frame2{animation:sway 5s ease-in-out infinite}.anim .frame2.side{animation-duration:4.2s;animation-delay:-1.3s}.anim .frame2.side+.frame2.big+.frame2.side{animation-delay:-2.6s}}
+@keyframes sway{0%,100%{rotate:-1.6deg}50%{rotate:1.6deg}}
+
+/* ---------- butterflies ---------- */
+.flies{position:fixed;inset:0;z-index:9;pointer-events:none;overflow:hidden;opacity:0;transition:opacity 1s}
+.flies.on{opacity:1}
+.fly{position:absolute;left:0;top:0;width:30px;height:24px;will-change:transform;animation:path1 22s linear infinite}
+.fly:nth-child(2){animation:path2 27s linear infinite -9s;width:24px;height:20px}
+.fly:nth-child(3){animation:path3 31s linear infinite -17s;width:20px;height:16px}
+.fly svg{width:100%;height:100%;overflow:visible}
+.fly .w{transform-box:fill-box;animation:flap .32s ease-in-out infinite alternate}
+.fly .w.l{transform-origin:100% 60%}.fly .w.r{transform-origin:0% 60%}
+@keyframes flap{to{transform:scaleX(.25)}}
+@keyframes path1{0%{transform:translate3d(-40px,70vh,0) rotate(12deg)}25%{transform:translate3d(30vw,48vh,0) rotate(-8deg)}50%{transform:translate3d(62vw,58vh,0) rotate(10deg)}75%{transform:translate3d(85vw,30vh,0) rotate(-6deg)}100%{transform:translate3d(110vw,12vh,0) rotate(8deg)}}
+@keyframes path2{0%{transform:translate3d(105vw,20vh,0) rotate(-10deg) scaleX(-1)}30%{transform:translate3d(70vw,34vh,0) rotate(6deg) scaleX(-1)}60%{transform:translate3d(35vw,22vh,0) rotate(-6deg) scaleX(-1)}100%{transform:translate3d(-40px,40vh,0) rotate(8deg) scaleX(-1)}}
+@keyframes path3{0%{transform:translate3d(20vw,105vh,0)}35%{transform:translate3d(10vw,70vh,0) rotate(-10deg)}70%{transform:translate3d(30vw,40vh,0) rotate(8deg)}100%{transform:translate3d(8vw,-30px,0)}}
+@media(prefers-reduced-motion:reduce){.flies{display:none}}
+
+/* ---------- 4. venue ---------- */
+.venue{padding-top:0}
+.vtop{position:relative;margin:0 calc(-1 * max(6vw,18px));height:min(64vw,420px);overflow:hidden}
+.vtop img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.vtop::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(251,244,234,0) 45%,var(--ivory) 98%)}
+.venue .h2s{margin-top:-8px}
+.vaddr{max-width:460px;margin:0 auto 18px}
+.vphoto{width:min(100%,560px);aspect-ratio:16/10;margin:10px auto 22px;overflow:hidden;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 62' preserveAspectRatio='none'%3E%3Cpath d='M0 0H100V54C88 60 76 50 62 56S38 62 24 55S6 56 0 58Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 62' preserveAspectRatio='none'%3E%3Cpath d='M0 0H100V54C88 60 76 50 62 56S38 62 24 55S6 56 0 58Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.vphoto img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- 5. a scene per celebration ---------- */
+.celebHead{padding-bottom:40px}
+.celebHead p{color:var(--muted)}
+.scenes{position:relative;background:var(--bd3)}
+.sc{position:relative;height:90vh;height:90svh;overflow:hidden}
+.sc>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sc::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(54,7,18,.1) 35%,rgba(54,7,18,.8))}
+.sc .card{position:absolute;z-index:2;left:max(6vw,16px);right:max(6vw,16px);bottom:max(8svh,78px);max-width:460px;margin:0 auto;padding:46px 22px 22px;text-align:center;background:var(--ivory) url(img/ivory.jpg) center/cover;color:var(--ink);border-radius:3px;box-shadow:0 14px 30px rgba(0,0,0,.35),inset 0 0 0 6px var(--ivory),inset 0 0 0 7px var(--gold)}
+.sc .d{font:400 12px Cinzel,serif;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.sc h3{font:400 clamp(50px,13vw,74px)/1 "Pinyon Script",cursive;color:var(--bd);margin:2px 0}
+.sc .alt{font-style:italic;color:var(--muted);margin-bottom:8px}
+.sc .meta{font-size:17px;margin-bottom:14px}
+.fan{position:absolute;left:50%;top:0;width:190px;height:118px;translate:-50% -86px;pointer-events:none}
+.fan svg{width:100%;height:100%;overflow:visible}
+.fan .tassel{transform-box:fill-box;transform-origin:50% 0}
+@media(prefers-reduced-motion:no-preference){.anim .fan .tassel{animation:swing 2.4s ease-in-out infinite}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.dots{display:none;position:absolute;z-index:4;right:max(3vw,14px);top:50%;translate:0 -50%;flex-direction:column;gap:10px}
+.dots i{width:8px;height:8px;rotate:45deg;background:rgba(232,211,162,.45);transition:transform .3s,background .3s}
+.dots i.on{background:var(--gold);transform:scale(1.5)}
+.anim .scenes{height:100vh;height:100svh;overflow:hidden}
+.anim .sc{position:absolute;inset:0;height:auto}
+.anim .dots{display:flex}
+
+/* ---------- 6. details ---------- */
+.ribbon{height:60px;position:relative;background:linear-gradient(180deg,rgba(201,162,90,0) 0 44%,rgba(201,162,90,.5) 44% 46%,rgba(201,162,90,0) 46%)}
+.ribbon svg{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(260px,70vw);height:40px;color:var(--gold)}
+.dblock{max-width:420px;margin:26px auto 10px}
+.dblock .ic{width:34px;height:34px;margin:0 auto 8px;color:var(--bd)}
+.dblock .capsT{font-size:clamp(18px,4.8vw,22px)}
+.dblock .orn{width:110px;margin:4px auto 10px}
+.faq p{margin:0 0 2px}
+.faq .q{font-weight:600}
+.faq .a{margin-bottom:14px;color:var(--muted)}
+
+/* ---------- 7. dress code ---------- */
+.dress{background:var(--bd3) url(img/satin.jpg) center/cover}
+.swatches{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:18px auto 20px}
+.swatches i{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 2px rgba(232,211,162,.8),0 6px 14px rgba(0,0,0,.35)}
+.dress .who{font:400 clamp(16px,4.2vw,19px)/1.5 Cinzel,serif;letter-spacing:.04em;color:var(--ivory);margin:0}
+
+/* ---------- 8. seven vows ---------- */
+.fire{width:min(130px,34vw);aspect-ratio:1;border-radius:50%;overflow:hidden;margin:0 auto 16px;padding:5px;background:url(img/gold.jpg) center/cover}
+.fire img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.vows .lead{color:var(--muted);margin:0 auto;max-width:520px}
+.vlist{max-width:620px;margin:32px auto 0;padding-left:64px;list-style:none;display:grid;gap:24px;text-align:left;position:relative}
+.vline{position:absolute;left:23px;top:8px;bottom:8px;width:2px;background:rgba(201,162,90,.3)}
+.vline i{position:absolute;inset:0;background:var(--gold);transform-origin:top}
+.vow{position:relative}
+.vow .num{position:absolute;left:-64px;top:0;width:46px;height:46px;rotate:45deg;background:var(--bd);box-shadow:inset 0 0 0 3px var(--bd),inset 0 0 0 4px var(--gold);display:grid;place-items:center}
+.vow .num span{rotate:-45deg;font:400 18px/1 Cinzel,serif;color:var(--gold2)}
+.vow h3{font:400 clamp(19px,4vw,23px) Cinzel,serif;color:var(--bd)}
+.vow h3 span{font-family:"Hind Vadodara",sans-serif;font-size:.72em;color:#9a7535;margin-left:8px}
+.vow .g{font-family:"Hind Vadodara",sans-serif;font-size:17px;margin:4px 0 2px}
+.vow .e{color:var(--muted);margin:0}
+
+/* ---------- 9. RSVP envelope ---------- */
+.rsvpSec{background:var(--bd3) url(img/satin.jpg) center/cover;color:var(--ivory);padding-bottom:clamp(70px,10vw,110px)}
+.rsvpSec .sub{color:var(--gold2)}
+.envl{position:relative;width:min(340px,86vw);aspect-ratio:4/3;margin:clamp(250px,64vw,290px) auto 0}
+.envl .back,.envl .front,.envl .lidOpen{background:url(img/a_cover.jpg) center 62%/cover}
+.envl .back{position:absolute;inset:0;border-radius:6px;box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.envl .back::after{content:"";position:absolute;inset:0;border-radius:6px;background:rgba(0,0,0,.4)}
+.envl .lidOpen{position:absolute;left:0;right:0;bottom:100%;height:62%;clip-path:polygon(0 100%,100% 100%,50% 0);filter:brightness(.75)}
+.envl .front{position:absolute;inset:0;z-index:3;clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%);border-radius:6px}
+.envl .front svg{position:absolute;inset:0;width:100%;height:100%}
+.rcard{position:absolute;z-index:2;left:7%;right:7%;top:6%;height:150%;transform:translateY(-70%);will-change:transform;background:var(--ivory) url(img/ivory.jpg) center/cover;color:var(--ink);border-radius:3px;padding:24px 18px;box-shadow:0 6px 18px rgba(0,0,0,.25),inset 0 0 0 6px var(--ivory),inset 0 0 0 7px var(--gold);display:flex;flex-direction:column;align-items:center}
+.anim .rcard{transform:none}
+.rcard .script{font-size:clamp(34px,9vw,44px);color:var(--bd);line-height:1.05}
+.rcard p{font-size:17px;margin:6px 0 12px}
+.rcard .miniSeal{width:64px;height:64px;border-radius:50%;padding:5px;background:url(img/gold.jpg) center/cover;margin:6px 0 10px}
+.rcard .miniSeal span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--ivory);font:400 13px Cinzel,serif;letter-spacing:.1em;color:var(--bd)}
+
+/* ---------- blessing ---------- */
+.bless{padding-bottom:calc(clamp(64px,10vw,120px) + 60px)}
+.bless .big{font-size:clamp(24px,4.8vw,36px);line-height:1.35;max-width:680px;margin:16px auto 14px}
+.bless .from{font:400 clamp(34px,8vw,46px) "Pinyon Script",cursive;color:var(--bd)}
+.contact{margin-top:16px;color:var(--muted);font-size:17px}
+footer{background:var(--bd3);color:var(--gold2);text-align:center;font-size:16px;padding:22px 22px 96px}
+footer small{display:block;font:400 13px Jost,sans-serif;margin-top:4px;color:#cdb2ac}
+
+/* ---------- floating menu ---------- */
+.bar{position:fixed;z-index:15;left:50%;bottom:max(12px,env(safe-area-inset-bottom,0px));translate:-50% 0;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:rgba(92,15,32,.96);border:1px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .45s}
+.anim .bar{transform:translateY(140%);opacity:0}
+.anim .bar.on{transform:none;opacity:1}
+.bar a,.bar button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:0;background:none;color:var(--gold2);text-decoration:none;font:400 13px Cinzel,serif;letter-spacing:.08em;white-space:nowrap}
+.bar .rsvp{background:var(--gold);color:var(--bd3);padding:0 18px}
+.bar svg{width:20px;height:20px}
+
+/* ---------- RSVP sheet ---------- */
+.sheetBg{position:fixed;inset:0;z-index:30;background:rgba(30,3,10,.6);display:none;align-items:flex-end;justify-content:center}
+.sheetBg.open{display:flex}
+.rs{width:min(520px,100%);max-height:92svh;overflow:auto;background:var(--ivory);color:var(--ink);border-top:3px solid var(--gold);padding:22px 22px max(22px,env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.3);text-align:left}
+.rs h3{font:400 38px "Pinyon Script",cursive;color:var(--bd)}
+.rs .x{float:right;min-width:44px;min-height:44px;border:0;background:none;font-size:26px;line-height:1;color:var(--muted)}
+.rs label,.rs legend{display:block;font:400 15px Jost,sans-serif;color:var(--muted);margin:14px 0 6px;padding:0}
+.rs fieldset{border:0;margin:0;padding:0}
+.rs input[type=text],.rs input[type=number]{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:1px solid var(--line);border-radius:3px;background:#fffdf8;color:var(--ink)}
+.rs input:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.choice,.evs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.choice label,.evs label{display:flex;align-items:center;gap:10px;margin:0;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:3px;background:#fffdf8;color:var(--ink);font:400 16px "Cormorant Garamond",serif}
+.choice input,.evs input{width:18px;height:18px;accent-color:var(--bd)}
+.rs .send{width:100%;margin-top:18px;min-height:50px}
+.rs .note{font:400 14px Jost,sans-serif;color:var(--muted);margin-top:10px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="divider" viewBox="0 0 200 20"><g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M2 10 H78"/><path d="M122 10 H198"/><path d="M78 10 c6-7 12-7 14 0"/><path d="M122 10 c-6-7-12-7-14 0"/></g><path d="M100 3 L107 10 L100 17 L93 10Z" fill="currentColor"/></symbol>
+  <symbol id="bigdiv" viewBox="0 0 260 40"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M4 20 H96"/><path d="M164 20 H256"/><path d="M96 20 c10-14 22-14 26-2 c2 6-4 10-8 6"/><path d="M164 20 c-10-14-22-14-26-2 c-2 6 4 10 8 6"/></g><path d="M130 6 L139 20 L130 34 L121 20Z" fill="currentColor"/></symbol>
+</svg>
+
+<div class="draft" id="draft">Test version: dates, venues and story are samples</div>
+
+<!-- 1. cover and palace -->
+<section class="intro" id="intro" aria-label="Invitation">
+  <div class="hero">
+    <div class="art heroArt" id="heroArt">
+      <img src="img/a_hero.jpg" alt="A white marble palace with a crystal chandelier, velvet curtains, a fountain and two doves" fetchpriority="high">
+      <div class="hnames" id="hnames">
+        <span class="n n1">Devarshi</span>
+        <span class="amp">&amp;</span>
+        <span class="n n2">Jay</span>
+        <svg class="rule" aria-hidden="true"><use href="#divider"/></svg>
+        <span class="d" id="heroDate"></span>
+      </div>
+    </div>
+  </div>
+  <div class="cover" id="cover">
+    <div class="half l mv" id="halfL"><div class="art"><img src="img/a_cover.jpg" alt=""></div></div>
+    <div class="half r mv" id="halfR"><div class="art"><img src="img/a_cover.jpg" alt=""></div></div>
+    <div class="art" style="pointer-events:none">
+      <div class="sealWrap" id="seal" style="pointer-events:auto">
+        <button class="seal" id="openBtn" type="button" aria-label="Tap to open the invitation">
+          <svg viewBox="0 0 100 122" aria-hidden="true">
+            <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e2b0"/><stop offset=".45" stop-color="#c79a4e"/><stop offset=".7" stop-color="#f1d79a"/><stop offset="1" stop-color="#9a6f2e"/></linearGradient><radialGradient id="pg" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f1e6d3"/><stop offset="1" stop-color="#d9c6a6"/></radialGradient></defs>
+            <path d="M50 2 C56 10 62 8 66 4 C66 12 72 16 80 14 C76 22 80 28 88 30 C82 36 84 44 92 48 C86 52 86 60 92 66 C84 68 82 76 86 84 C78 84 74 90 76 98 C68 96 62 100 60 108 C56 102 52 104 50 120 C48 104 44 102 40 108 C38 100 32 96 24 98 C26 90 22 84 14 84 C18 76 16 68 8 66 C14 60 14 52 8 48 C16 44 18 36 12 30 C20 28 24 22 20 14 C28 16 34 12 34 4 C38 8 44 10 50 2Z" fill="url(#gg)" stroke="#8a6228" stroke-width=".8"/>
+            <ellipse cx="50" cy="58" rx="32" ry="38" fill="url(#pg)" stroke="#a87c38" stroke-width="2"/>
+            <ellipse cx="50" cy="58" rx="28" ry="34" fill="none" stroke="#c9a25a" stroke-width=".8"/>
+          </svg>
+          <span class="mono" id="mono"></span>
+        </button>
+        <div class="pull" id="pull" role="button" tabindex="0" aria-label="Pull the pearls to open the invitation">
+          <svg viewBox="0 0 20 64" aria-hidden="true"><g fill="#f4ead8" stroke="#c9a25a" stroke-width=".6"><circle cx="10" cy="3" r="2.6"/><circle cx="10" cy="9" r="2.6"/><circle cx="10" cy="15" r="2.6"/><circle cx="10" cy="21" r="2.6"/><circle cx="10" cy="27" r="2.6"/><circle cx="10" cy="33" r="2.6"/></g><g class="tas"><circle cx="10" cy="39" r="3.6" fill="#d9b56a" stroke="#8a6228" stroke-width=".6"/><path d="M6.5 42h7l1.5 18h-10z" fill="#c9a25a" stroke="#8a6228" stroke-width=".5"/><path d="M7.5 44v15M10 44v16M12.5 44v15" stroke="#8a6228" stroke-width=".4"/></g></svg>
+        </div>
+        <p class="tapTxt">TAP OR PULL THE PEARLS</p>
+      </div>
+    </div>
+  </div>
+  <div class="glow" id="glow"></div>
+  <button class="skip" id="skipBtn" type="button">Skip opening</button>
+</section>
+
+<!-- 2. welcome card -->
+<section class="band welcome" id="welcome">
+  <div class="wcard rv">
+    <img src="img/a_card.jpg" alt="An ivory card in an ornate gold frame with burgundy and ivory roses" loading="lazy">
+    <div class="wtext">
+      <h2>Welcome</h2>
+      <svg class="orn" aria-hidden="true"><use href="#divider"/></svg>
+      <p>With hearts full of happiness and the blessings of our elders, <span class="n1">Devarshi</span> and <span class="n2">Jay</span> welcome you to share in one of the most special days of their lives.</p>
+      <h3>Join us</h3>
+      <div class="scratch" id="scratch">
+        <div class="under"><b id="scratchDate"></b><span id="scratchWhen"></span></div>
+        <canvas id="foil" aria-label="Gold panel. Rub it with your finger to reveal the wedding date"></canvas>
+      </div>
+      <p class="scratchHelp" id="scratchHelp">Rub the gold to reveal the date <button class="linkBtn" id="revealBtn" type="button">or tap here</button></p>
+    </div>
+  </div>
+</section>
+
+<!-- save the date -->
+<section class="band savedate ivory" id="savedate">
+  <h2 class="mix rv">Save the <span class="script">date</span></h2>
+  <div class="cal rv" id="cal">
+    <div class="medal2" id="calMono"></div>
+    <div class="mon" id="calMon"></div>
+    <div class="grid" id="calGrid"></div>
+    <p class="day" id="calDay"></p>
+    <a class="addcal" id="addCal" href="#" target="_blank" rel="noopener">Add to calendar</a>
+  </div>
+</section>
+
+<!-- 3. the couple -->
+<section class="band couple">
+  <div class="hang" id="hang"></div>
+  <p class="cap rv"><span class="n1">Devarshi</span> &amp; <span class="n2">Jay</span></p>
+</section>
+
+<!-- 4. the venue -->
+<section class="band venue ivory" id="venue">
+  <div class="vtop"><img src="img/a_venuetop.jpg" alt="" loading="lazy"></div>
+  <h2 class="mix rv">Meet us in <span class="script" id="vCity"></span></h2>
+  <p class="h2s rv" style="font-size:clamp(34px,8vw,46px);margin-top:6px">The Venue</p>
+  <svg class="orn rv" aria-hidden="true"><use href="#divider"/></svg>
+  <p class="capsT rv" id="vName"></p>
+  <p class="vaddr rv" id="vAddr"></p>
+  <div class="vphoto rv"><img src="img/sc_reception.jpg" alt="A lawn set for a wedding dinner under fairy lights" loading="lazy"></div>
+  <div id="vMap" class="rv"></div>
+</section>
+
+<!-- 5. the celebrations -->
+<section class="band celebHead ivory">
+  <div class="ribbon" aria-hidden="true"><svg><use href="#bigdiv"/></svg></div>
+  <h2 class="h2s rv">The Celebrations</h2>
+  <p class="rv" id="celebSub"></p>
+</section>
+<section class="scenes" id="scenes" aria-label="Dates and venues">
+  <div class="dots" id="dots" aria-hidden="true"></div>
+</section>
+
+<!-- 6. the details -->
+<section class="band details ivory" id="details">
+  <div class="ribbon" aria-hidden="true"><svg><use href="#bigdiv"/></svg></div>
+  <h2 class="h2s rv">The Details</h2>
+  <svg class="orn rv" aria-hidden="true"><use href="#divider"/></svg>
+  <div class="dblock rv">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></svg>
+    <p class="capsT">Stay with us</p>
+    <svg class="orn" aria-hidden="true"><use href="#divider"/></svg>
+    <p id="hotel"></p>
+    <div id="hotelBtn"></div>
+  </div>
+  <div class="dblock faq rv">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <p class="capsT">FAQ</p>
+    <svg class="orn" aria-hidden="true"><use href="#divider"/></svg>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<!-- 7. dress code -->
+<section class="band dress satin" id="dress">
+  <h2 class="h2s rv">Dress Code</h2>
+  <svg class="orn rv" aria-hidden="true" style="color:var(--gold2)"><use href="#divider"/></svg>
+  <div class="swatches rv" id="swatches"></div>
+  <div class="rv" id="dressText"></div>
+</section>
+
+<!-- 8. seven vows -->
+<section class="band vows ivory" id="vows">
+  <div class="fire rv"><img src="img/sc_wedding.jpg" alt="The sacred fire at a wedding" loading="lazy"></div>
+  <h2 class="h2s rv">The Seven Vows</h2>
+  <svg class="orn rv" aria-hidden="true"><use href="#divider"/></svg>
+  <p class="lead rv"><span class="gu">સાત ફેરા</span> · seven circles around the sacred fire, one promise with each</p>
+  <ol class="vlist" id="vlist"><div class="vline" aria-hidden="true"><i id="vfill"></i></div></ol>
+</section>
+
+<!-- 9. RSVP -->
+<section class="band rsvpSec" id="rsvpSec">
+  <h2 class="h2s rv">Will you join us?</h2>
+  <p class="sub rv" id="rsvpBy"></p>
+  <div class="envl" id="envl">
+    <div class="back"></div>
+    <div class="lidOpen"></div>
+    <div class="rcard" id="rcard">
+      <div class="script">Confirm Your Attendance</div>
+      <div class="miniSeal"><span>RSVP</span></div>
+      <p>Let the family know who is coming and to which celebrations.</p>
+      <button class="pill" id="rsvpCardBtn" type="button">Reply now</button>
+    </div>
+    <div class="front"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,0 50,52 100,0" fill="none" stroke="#e0c27f" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg></div>
+  </div>
+</section>
+
+<section class="band bless ivory">
+  <svg class="orn" aria-hidden="true" style="width:220px;height:30px"><use href="#bigdiv"/></svg>
+  <p class="big rv">Thank you for being part of our joy, and of memories we will cherish forever.</p>
+  <p class="from rv" id="from"></p>
+  <p class="contact rv" id="contact"></p>
+</section>
+
+<footer>We look forward to celebrating with you<small>Artwork made for this invitation · photos from Pexels, free to use</small></footer>
+
+<nav class="bar" id="bar" aria-label="Invitation menu">
+  <a href="#scenes" data-go="#scenes">Events</a>
+  <a href="#venue" data-go="#venue">Venue</a>
+  <button class="rsvp" id="rsvpBtn" type="button">RSVP</button>
+  <button id="musicBtn" type="button" aria-pressed="false" aria-label="Play music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path id="muteLine" d="M3 3l18 18"/></svg></button>
+</nav>
+
+<div class="sheetBg" id="sheetBg">
+  <div class="rs" role="dialog" aria-modal="true" aria-labelledby="rsTitle">
+    <button class="x" id="rsClose" type="button" aria-label="Close">&times;</button>
+    <h3 id="rsTitle">Confirm Your Attendance</h3>
+    <p class="note" id="rsNote">Your reply goes to the family on WhatsApp.</p>
+    <label for="rsName">Your name</label>
+    <input type="text" id="rsName" autocomplete="name">
+    <fieldset>
+      <legend>Will you be attending?</legend>
+      <div class="choice">
+        <label><input type="radio" name="rsGo" id="rsYes" value="yes" checked> Accept with pleasure</label>
+        <label><input type="radio" name="rsGo" id="rsNo" value="no"> Decline with regret</label>
+      </div>
+    </fieldset>
+    <div id="rsYesPart">
+      <label for="rsCount">Number of guests attending</label>
+      <input type="number" id="rsCount" min="1" max="20" value="2" inputmode="numeric">
+      <label>Which celebrations will you attend</label>
+      <div class="evs" id="rsEvents"></div>
+    </div>
+    <div id="rsSendWrap"></div>
+  </div>
+</div>
+
+<div class="flies" id="flies" aria-hidden="true">
+  <div class="fly"><svg viewBox="0 0 30 24"><path class="w l" d="M15 12C11 3 3 1 2 6c-1 5 5 7 13 6zM15 13c-6 1-10 5-8 8 2 2 6-1 8-8z" fill="#e8c98a" fill-opacity=".55" stroke="#b8893e" stroke-width=".7"/><path class="w r" d="M15 12c4-9 12-11 13-6 1 5-5 7-13 6zM15 13c6 1 10 5 8 8-2 2-6-1-8-8z" fill="#e8c98a" fill-opacity=".55" stroke="#b8893e" stroke-width=".7"/><path d="M15 8v10" stroke="#7a5424" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+  <div class="fly"><svg viewBox="0 0 30 24"><path class="w l" d="M15 12C11 3 3 1 2 6c-1 5 5 7 13 6zM15 13c-6 1-10 5-8 8 2 2 6-1 8-8z" fill="#d98b9a" fill-opacity=".5" stroke="#b8893e" stroke-width=".7"/><path class="w r" d="M15 12c4-9 12-11 13-6 1 5-5 7-13 6zM15 13c6 1 10 5 8 8-2 2-6-1-8-8z" fill="#d98b9a" fill-opacity=".5" stroke="#b8893e" stroke-width=".7"/><path d="M15 8v10" stroke="#7a5424" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+  <div class="fly"><svg viewBox="0 0 30 24"><path class="w l" d="M15 12C11 3 3 1 2 6c-1 5 5 7 13 6zM15 13c-6 1-10 5-8 8 2 2 6-1 8-8z" fill="#e8c98a" fill-opacity=".55" stroke="#b8893e" stroke-width=".7"/><path class="w r" d="M15 12c4-9 12-11 13-6 1 5-5 7-13 6zM15 13c6 1 10 5 8 8-2 2-6-1-8-8z" fill="#e8c98a" fill-opacity=".55" stroke="#b8893e" stroke-width=".7"/><path d="M15 8v10" stroke="#7a5424" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+</div>
+
+<audio id="music" src="music.mp3" loop preload="none"></audio>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+/* ---------- WEDDING DETAILS: change these; null shows a dotted placeholder ---------- */
+const W = {
+  sample: true,           // true shows the "test version" pill at the top
+  name1: "Devarshi",
+  name2: "Jay",
+  families: "the families of Devarshi & Jay",
+  weddingStart: "2027-02-20T19:30",   // India time (sample)
+  city: "Ahmedabad",
+  rsvpBy: "2027-02-01",   // reply-by date (sample)
+  photos: [],             // the couple's photo, e.g. "img/couple.jpg"
+  contact: "Family contact, 90000 00000",
+  rsvpWhatsApp: null,     // the family's WhatsApp number with country code, digits only, e.g. "919800000000"
+  hotel: null,            // e.g. "Rooms are held for guests at Hotel Name, near the venue"
+  hotelLink: null,        // booking link for the hotel
+  faq: [
+    {q:"Are children welcome?", a:"Yes, the whole family is welcome at every celebration."},
+    {q:"Is there parking?", a:"Yes, parking is free at the venue."}
+  ],
+  dress: {
+    swatches: ["#f4eee4", "#d9c7ab", "#e6c1bd", "#7a1a2e", "#1f3a7a", "#1c1c1c"],
+    lines: ["Men: sherwani or kurta in ivory, beige or black", "Ladies: lehenga or saree in beige, blush or burgundy"]
+  },
+  events: [
+    {name:"Haldi",     alt:"Pithi",                  img:"img/sc_haldi.jpg",     date:"2027-02-18", time:"10:00", venue:"Family home, Satellite, Ahmedabad", map:"https://www.google.com/maps/search/?api=1&query=Satellite%2C%20Ahmedabad"},
+    {name:"Mehndi",    alt:"Henna ceremony",         img:"img/sc_mehndi.jpg",    date:"2027-02-18", time:"16:00", venue:"Family home, Satellite, Ahmedabad", map:"https://www.google.com/maps/search/?api=1&query=Satellite%2C%20Ahmedabad"},
+    {name:"Sangeet",   alt:"Music, dance and garba", img:"img/sc_sangeet.jpg",   date:"2027-02-19", time:"19:30", venue:"Party plot, SG Highway, Ahmedabad", map:"https://www.google.com/maps/search/?api=1&query=SG%20Highway%2C%20Ahmedabad"},
+    {name:"Wedding",   alt:"Hast Melap and pheras",  img:"img/sc_wedding.jpg",   date:"2027-02-20", time:"19:30", venue:"Banquet lawn, Sindhu Bhavan Road, Ahmedabad", map:"https://www.google.com/maps/search/?api=1&query=Sindhu%20Bhavan%20Road%2C%20Ahmedabad"},
+    {name:"Reception", alt:"Dinner and blessings",   img:"img/sc_reception.jpg", date:"2027-02-21", time:"19:30", venue:"Banquet lawn, Sindhu Bhavan Road, Ahmedabad", map:"https://www.google.com/maps/search/?api=1&query=Sindhu%20Bhavan%20Road%2C%20Ahmedabad"}
+  ],
+  vows: [
+    {gu:"પહેલો ફેરો", en:"Nourishment", g:"અમે એકબીજાનું પોષણ કરીશું અને સાથે મળીને ઘર ચલાવીશું.", e:"We will nourish and care for each other and build our home together."},
+    {gu:"બીજો ફેરો", en:"Strength", g:"તન, મન અને આત્માથી સાથે મળીને મજબૂત બનીશું.", e:"We will grow strong together in body, mind and spirit."},
+    {gu:"ત્રીજો ફેરો", en:"Prosperity", g:"ઈમાનદારીથી કમાઈશું અને જે કંઈ હશે તે વહેંચીશું.", e:"We will earn honestly and share all that we have."},
+    {gu:"ચોથો ફેરો", en:"Family", g:"એકબીજાના પરિવારને પ્રેમ અને આદર આપીશું.", e:"We will love and respect each other's families."},
+    {gu:"પાંચમો ફેરો", en:"Children", g:"અમારાં બાળકોને પ્રેમ અને સંસ્કાર આપીશું.", e:"We will raise our children with love and good values."},
+    {gu:"છઠ્ઠો ફેરો", en:"Health", g:"દરેક ઋતુમાં, સુખ-દુઃખમાં અને માંદગીમાં સાથે રહીશું.", e:"We will stand together in every season, in joy, sorrow and sickness."},
+    {gu:"સાતમો ફેરો", en:"Friendship", g:"જીવનભર એકબીજાના સાચા મિત્ર અને સાથી બની રહીશું.", e:"We will be true friends and companions for life."}
+  ]
+};
+/* ----------------------------------------------------------------------------------- */
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ph = (v, label) => v ? esc(v) : `<span class="ph">${esc(label)}</span>`;
+const $ = id => document.getElementById(id);
+const ist = s => new Date(s + ":00+05:30");
+const tz = {timeZone:"Asia/Kolkata"};
+const longDate = d => d.toLocaleDateString("en-IN", {day:"numeric", month:"long", year:"numeric", ...tz});
+const fmtShort = s => new Date(s + "T12:00:00+05:30").toLocaleDateString("en-IN", {weekday:"short", day:"numeric", month:"short", ...tz});
+const fmtTime = t => new Date(`2000-01-01T${t}:00`).toLocaleTimeString("en-IN", {hour:"numeric", minute:"2-digit"}).toUpperCase();
+const pin = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>`;
+
+/* ---- text ---- */
+document.querySelectorAll(".n1").forEach(e => e.innerHTML = ph(W.name1, "First name"));
+document.querySelectorAll(".n2").forEach(e => e.innerHTML = ph(W.name2, "Second name"));
+$("mono").textContent = (W.name1 ? W.name1[0] : "") + "&" + (W.name2 ? W.name2[0] : "");
+const wd = W.weddingStart ? ist(W.weddingStart) : null;
+const wed = W.events.find(e => /wedding/i.test(e.name)) || W.events[0];
+$("heroDate").innerHTML = wd ? esc(longDate(wd)) : ph(null, "Wedding date");
+$("scratchDate").innerHTML = wd ? esc(longDate(wd)) : ph(null, "Wedding date");
+$("scratchWhen").innerHTML = (wd ? esc(wd.toLocaleDateString("en-IN", {weekday:"long", ...tz})) : "") + (wed && wed.time ? " · " + esc(fmtTime(wed.time)) : "");
+$("hang").innerHTML = [1, 0, 2].map((k, j) => `<div class="frame2 ${j === 1 ? "big" : "side"} rv"><div class="fr"><div>${W.photos[k] ? `<img src="${esc(W.photos[k])}" alt="Devarshi and Jay, photo ${k + 1}" loading="lazy">` : `Photo ${k + 1} of the couple`}</div></div></div>`).join("");
+$("vCity").innerHTML = ph(W.city, "City");
+/* save the date calendar */
+if (wd) {
+  const y = +W.weddingStart.slice(0, 4), m = +W.weddingStart.slice(5, 7) - 1, dd = +W.weddingStart.slice(8, 10);
+  const first = new Date(Date.UTC(y, m, 1)).getUTCDay(), n = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+  $("calMon").innerHTML = esc(new Date(Date.UTC(y, m, 15)).toLocaleDateString("en-IN", {month:"long", timeZone:"UTC"})) + `<span>${y}</span>`;
+  const heart = `<svg viewBox="0 0 46 44" aria-hidden="true"><path id="heartPath" d="M23 40 C12 32 3 25 3 15 C3 8 8 3 14 3 C18 3 21 5 23 9 C25 5 28 3 32 3 C38 3 43 8 43 15 C43 25 34 32 23 40Z" fill="none" stroke="#a3243b" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+  $("calGrid").innerHTML = ["Su","Mo","Tu","We","Th","Fr","Sa"].map(d => `<span class="wd">${d}</span>`).join("") + "<span></span>".repeat(first) +
+    Array.from({length: n}, (_, i) => i + 1 === dd ? `<span class="hit" aria-label="${dd}, the wedding day">${heart}${dd}</span>` : `<span>${i + 1}</span>`).join("");
+  $("calDay").textContent = wd.toLocaleDateString("en-IN", {weekday:"long", day:"numeric", month:"long", ...tz});
+} else { $("calGrid").innerHTML = ph(null, "Wedding date"); }
+$("calMono").textContent = $("mono").textContent;
+const vParts = (wed && wed.venue || "").split(",");
+$("vName").innerHTML = wed && wed.venue ? esc(vParts[0]) : ph(null, "Venue name");
+$("vAddr").innerHTML = wed && wed.venue ? esc(vParts.slice(1).join(",").trim() || W.city) : ph(null, "Venue address");
+$("vMap").innerHTML = wed && wed.map ? `<a class="pill" href="${esc(wed.map)}" target="_blank" rel="noopener">${pin}Google Maps</a>` : `<span class="pill off">Map link to come</span>`;
+const days = [...new Set(W.events.map(e => e.date))];
+const dayNo = d => days.indexOf(d) + 1;
+$("celebSub").textContent = `${W.events.length} celebrations over ${days.length} days`;
+$("hotel").innerHTML = W.hotel ? esc(W.hotel) : `Rooms for out-of-town guests: ${ph(null, "Hotel name near the venue")}`;
+$("hotelBtn").innerHTML = W.hotelLink ? `<a class="pill" href="${esc(W.hotelLink)}" target="_blank" rel="noopener">Book hotel stay</a>` : `<span class="pill off">Hotel link to come</span>`;
+$("faq").innerHTML = W.faq.map(f => `<p class="q">${esc(f.q)}</p><p class="a">${esc(f.a)}</p>`).join("");
+$("swatches").innerHTML = W.dress.swatches.map(c => `<i style="background:${esc(c)}"></i>`).join("");
+$("dressText").innerHTML = W.dress.lines.map(l => `<p class="who">${esc(l)}</p>`).join("");
+$("rsvpBy").innerHTML = W.rsvpBy ? "Kindly reply by " + esc(longDate(new Date(W.rsvpBy + "T12:00:00+05:30"))) : "Kindly reply at your earliest";
+$("from").innerHTML = "With love, " + ph(W.families, "Family names");
+$("contact").innerHTML = "For any help on the day, please contact " + ph(W.contact, "Name and phone number");
+if (!W.sample) $("draft").remove();
+
+/* ---- one scene per celebration ---- */
+const calLink = e => {
+  if (!e.date || !e.time) return "";
+  const a = ist(`${e.date}T${e.time}`), b = new Date(a.getTime() + 3 * 3600e3);
+  const f = d => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const who = [W.name1, W.name2].filter(Boolean).join(" & ");
+  const q = new URLSearchParams({action:"TEMPLATE", text:`${e.name}${who ? " · " + who : ""}`, dates:`${f(a)}/${f(b)}`, location:e.venue || ""});
+  return `<a class="pill o" href="https://calendar.google.com/calendar/render?${esc(q.toString())}" target="_blank" rel="noopener">Add to calendar</a>`;
+};
+const fanCols = ["#d9a43a", "#5f8a4a", "#7a4aa0", "#8a1f35", "#2f7f7a"];
+const BL = 13, SPREAD = 150;
+const fanSvg = (i, e) => {
+  const c = fanCols[i % fanCols.length];
+  const blades = Array.from({length: BL}, (_, k) => { const a = -SPREAD / 2 + k * SPREAD / (BL - 1);
+    return `<g class="bl" data-a="${a.toFixed(1)}" transform="rotate(${a.toFixed(1)})"><path d="M-3 0 L-9.5 -92 Q0 -97 9.5 -92 L3 0Z" fill="url(#fg${i})" stroke="#e8cf92" stroke-width=".8"/><path d="M0 -14 V-86" stroke="#f3e2b8" stroke-width=".5" opacity=".7"/><circle cx="0" cy="-88" r="1.8" fill="#fff7e6"/><circle cx="0" cy="-74" r="1.2" fill="#f6e3b4"/></g>`; }).join("");
+  return `<svg viewBox="-100 -102 200 128" aria-hidden="true"><defs><linearGradient id="fg${i}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${c}" stop-opacity=".85"/><stop offset=".75" stop-color="${c}"/><stop offset="1" stop-color="#f1d79a"/></linearGradient></defs>${blades}
+    <g class="tassel"><path d="M0 14 V20" stroke="#b8893e" stroke-width="1"/><path d="M-4 20h8l2 16h-12z" fill="#c9a25a" stroke="#8a6228" stroke-width=".5"/></g>
+    <circle r="15" fill="${c}" stroke="#e8cf92" stroke-width="2.2"/><circle r="11" fill="none" stroke="#f3e2b8" stroke-width=".6"/><text y="6" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="17" fill="#fbf1dc">${esc(e.name[0])}</text></svg>`;
+};
+$("scenes").insertAdjacentHTML("beforeend", W.events.map((e, i) => `
+  <article class="sc" data-i="${i}">
+    <img src="${esc(e.img)}" alt="" loading="lazy">
+    <div class="card"><div class="fan">${fanSvg(i, e)}</div>
+      <div class="d">Day ${dayNo(e.date)}${e.date ? " · " + esc(fmtShort(e.date)) : ""}${e.time ? " · " + esc(fmtTime(e.time)) : ""}</div>
+      <h3>${esc(e.name)}</h3>
+      <div class="alt">${esc(e.alt)}</div>
+      <div class="meta">${ph(e.venue, "Venue name and address")}</div>
+      <div class="btns">
+        ${e.map ? `<a class="pill" href="${esc(e.map)}" target="_blank" rel="noopener">${pin}Google Maps</a>` : `<span class="pill off">Map link to come</span>`}
+        ${calLink(e)}
+      </div>
+    </div>
+  </article>`).join(""));
+{ const a = document.createElement("div"); a.innerHTML = calLink(wed); const l = a.querySelector("a"); if (l) $("addCal").href = l.href; else $("addCal").remove(); }
+$("dots").innerHTML = W.events.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("");
+
+/* ---- seven vows ---- */
+$("vlist").insertAdjacentHTML("beforeend", W.vows.map((v, i) => `
+  <li class="vow"><span class="num"><span>${i + 1}</span></span>
+    <h3>${esc(v.en)}<span>${esc(v.gu)}</span></h3>
+    <p class="g" lang="gu">${esc(v.g)}</p>
+    <p class="e">${esc(v.e)}</p>
+  </li>`).join(""));
+
+/* ---- music ---- */
+const music = $("music");
+const setMusicUi = on => { $("musicBtn").setAttribute("aria-pressed", on); $("musicBtn").setAttribute("aria-label", on ? "Pause music" : "Play music"); $("muteLine").style.display = on ? "none" : ""; };
+const playMusic = () => { music.volume = 0.55; const p = music.play(); if (p && p.then) p.then(() => setMusicUi(true)).catch(() => setMusicUi(false)); };
+$("musicBtn").addEventListener("click", () => { if (music.paused) playMusic(); else { music.pause(); setMusicUi(false); } });
+setMusicUi(false);
+
+/* ---- scratch the gold to reveal the date ---- */
+const foil = $("foil"), fx = foil.getContext ? foil.getContext("2d") : null;
+let revealed = false, moves = 0, lastPt = null;
+const gold = new Image();
+const paintFoil = () => {
+  if (!fx || revealed) return;
+  const r = foil.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+  if (!r.width) return;
+  foil.width = Math.round(r.width * dpr); foil.height = Math.round(r.height * dpr);
+  fx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  fx.globalCompositeOperation = "source-over";
+  const s = Math.max(r.width / gold.width, r.height / gold.height) || 1;
+  if (gold.complete && gold.naturalWidth) fx.drawImage(gold, (r.width - gold.width * s) / 2, (r.height - gold.height * s) / 2, gold.width * s, gold.height * s);
+  else { fx.fillStyle = "#c9a25a"; fx.fillRect(0, 0, r.width, r.height); }
+  fx.fillStyle = "rgba(92,15,32,.55)"; fx.fillRect(0, r.height / 2 - 15, r.width, 30);
+  fx.fillStyle = "#fbf4ea"; fx.font = `400 ${Math.max(11, Math.round(r.width / 22))}px Cinzel, serif`; fx.textAlign = "center"; fx.textBaseline = "middle";
+  fx.fillText("RUB HERE", r.width / 2, r.height / 2);
+};
+if (fx) { gold.onload = paintFoil; gold.src = "img/gold.jpg"; paintFoil(); }
+const reveal = () => {
+  if (revealed) return; revealed = true;
+  foil.style.transition = "opacity .6s"; foil.style.opacity = "0";
+  setTimeout(() => foil.remove(), 650);
+  $("scratchHelp").textContent = "Save the date";
+  const u = $("scratch").querySelector(".under");
+  if (fx && u.animate && !matchMedia("(prefers-reduced-motion: reduce)").matches) u.animate([{transform:"scale(.92)"}, {transform:"scale(1.05)"}, {transform:"scale(1)"}], {duration:900, easing:"cubic-bezier(.2,.7,.3,1)"});
+};
+const cleared = () => {
+  const w = foil.width, h = foil.height, step = 10;
+  let data;
+  try { data = fx.getImageData(0, 0, w, h).data; } catch (e) { return moves > 50 ? 1 : 0; }
+  let clear = 0, total = 0;
+  for (let y = step / 2; y < h; y += step) for (let x = step / 2; x < w; x += step) { total++; if (data[(Math.floor(y) * w + Math.floor(x)) * 4 + 3] < 40) clear++; }
+  return clear / total;
+};
+const scratchAt = (x, y) => {
+  fx.globalCompositeOperation = "destination-out";
+  fx.lineWidth = 36; fx.lineCap = "round"; fx.lineJoin = "round";
+  fx.beginPath();
+  if (lastPt) { fx.moveTo(lastPt.x, lastPt.y); fx.lineTo(x, y); fx.stroke(); }
+  else { fx.arc(x, y, 18, 0, Math.PI * 2); fx.fill(); }
+  lastPt = {x, y};
+  if (++moves % 8 === 0 && cleared() > 0.45) reveal();
+};
+const pt = e => { const r = foil.getBoundingClientRect(); return {x: e.clientX - r.left, y: e.clientY - r.top}; };
+if (fx) {
+  foil.addEventListener("pointerdown", e => { foil.setPointerCapture(e.pointerId); lastPt = null; const p = pt(e); scratchAt(p.x, p.y); });
+  foil.addEventListener("pointermove", e => { if (e.buttons || e.pointerType === "touch") { const p = pt(e); scratchAt(p.x, p.y); } });
+  foil.addEventListener("pointerup", () => { lastPt = null; if (!revealed && cleared() > 0.45) reveal(); });
+}
+$("revealBtn").addEventListener("click", reveal);
+if (!fx) reveal();
+let rw = innerWidth; addEventListener("resize", () => { if (!revealed && Math.abs(innerWidth - rw) > 40) { rw = innerWidth; paintFoil(); } });
+
+/* ---- RSVP by WhatsApp ---- */
+$("rsEvents").innerHTML = W.events.map((e, i) => `<label><input type="checkbox" id="rsEv${i}" checked> ${esc(e.name)}</label>`).join("");
+const going = () => $("rsYes").checked;
+const rsLink = () => {
+  const name = $("rsName").value.trim(), n = $("rsCount").value || "1";
+  const evs = W.events.filter((_, i) => $("rsEv" + i).checked).map(e => e.name);
+  const couple = [W.name1, W.name2].filter(Boolean).join(" & ");
+  const msg = going() && evs.length
+    ? `Hello! This is ${name || "___"}. We accept with pleasure and would love to join ${couple}'s celebrations. We are ${n} ${n === "1" ? "guest" : "guests"} for: ${evs.join(", ")}.`
+    : `Hello! This is ${name || "___"}. Sorry, we won't be able to make it to ${couple}'s celebrations, but we send our love and blessings.`;
+  return `https://wa.me/${W.rsvpWhatsApp}?text=${encodeURIComponent(msg)}`;
+};
+$("rsSendWrap").innerHTML = W.rsvpWhatsApp
+  ? `<a class="pill send" id="rsSend" href="${esc(rsLink())}" target="_blank" rel="noopener">Send my reply on WhatsApp</a><p class="note">WhatsApp opens with your message ready. Tap send there.</p>`
+  : `<span class="pill off send">Send my reply on WhatsApp</span><p class="note">The family's WhatsApp number is still to be added to this invitation.</p>`;
+const refreshSend = () => { $("rsYesPart").hidden = !going(); const a = $("rsSend"); if (a) a.href = rsLink(); };
+document.querySelector(".rs").addEventListener("input", refreshSend);
+document.querySelector(".rs").addEventListener("change", refreshSend);
+let opener = null;
+const openSheet = e => { opener = e && e.currentTarget; $("sheetBg").classList.add("open"); refreshSend(); setTimeout(() => $("rsName").focus(), 50); };
+const closeSheet = () => { $("sheetBg").classList.remove("open"); (opener || $("rsvpBtn")).focus(); };
+$("rsvpBtn").addEventListener("click", openSheet);
+$("rsvpCardBtn").addEventListener("click", openSheet);
+$("rsClose").addEventListener("click", closeSheet);
+$("sheetBg").addEventListener("click", e => { if (e.target === $("sheetBg")) closeSheet(); });
+addEventListener("keydown", e => { if (e.key === "Escape" && $("sheetBg").classList.contains("open")) closeSheet(); });
+
+/* ---- pull the pearls ---- */
+let opened = false;
+const pullEl = $("pull");
+const doOpen = fast => { if (opened) return; opened = true; playMusic(); openTo(fast); };
+let pStart = null, pY = 0;
+pullEl.addEventListener("pointerdown", e => { pStart = e.clientY; pullEl.setPointerCapture(e.pointerId); pullEl.style.transition = "none"; });
+pullEl.addEventListener("pointermove", e => { if (pStart === null) return; pY = Math.max(0, Math.min(110, e.clientY - pStart)); pullEl.style.transform = `translateY(${pY}px)`; if (pY > 70) { pStart = null; doOpen(); } });
+const endPull = () => { pStart = null; pullEl.style.transition = "transform .5s cubic-bezier(.3,1.6,.5,1)"; pullEl.style.transform = ""; };
+pullEl.addEventListener("pointerup", endPull); pullEl.addEventListener("pointercancel", endPull);
+pullEl.addEventListener("click", () => doOpen());
+pullEl.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); doOpen(); } });
+let openTo = () => {};
+
+/* ---- animation ---- */
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const G = window.gsap, ST = window.ScrollTrigger;
+let lenis = null;
+const goTo = (y, dur) => { if (lenis) lenis.scrollTo(y, {duration: dur || 2.4}); else scrollTo({top: y, behavior: reduce ? "auto" : "smooth"}); };
+document.querySelectorAll("[data-go]").forEach(a => a.addEventListener("click", e => {
+  const t = document.querySelector(a.dataset.go); if (!t) return;
+  e.preventDefault();
+  const st = t.id === "scenes" && ST && ST.getById ? ST.getById("scenes") : null;
+  goTo(st ? st.start : t.getBoundingClientRect().top + scrollY, 1.6);
+}));
+
+if (!G || !ST || reduce) {
+  openTo = () => goTo($("intro").offsetHeight);
+  $("openBtn").addEventListener("click", () => { playMusic(); goTo($("intro").offsetHeight); });
+} else {
+  G.registerPlugin(ST);
+  ST.config({ignoreMobileResize: true});
+  document.documentElement.classList.add("anim");
+
+  if (window.Lenis) {
+    try {
+      lenis = new window.Lenis({lerp: 0.09, smoothWheel: true});
+      lenis.on("scroll", ST.update);
+      G.ticker.add(t => lenis.raf(t * 1000));
+      G.ticker.lagSmoothing(0);
+    } catch (e) { lenis = null; }
+  }
+  const sc = 1;
+  G.set("#hnames > *", {autoAlpha: 0, y: 18});
+
+  /* 1. the satin parts from the seal, light spills out, and the palace comes forward */
+  const open = G.timeline({
+    defaults: {ease: "none"},
+    scrollTrigger: {id: "intro", trigger: "#intro", start: "top top", end: "+=220%", pin: true, scrub: sc, anticipatePin: 1}
+  });
+  open.to("#seal", {scale: 1.2, autoAlpha: 0, duration: 0.08, ease: "power1.in"}, 0)
+    .to("#glow", {autoAlpha: 1, duration: 0.1}, 0.04)
+    .to("#halfL", {xPercent: -70, duration: 0.34, ease: "power2.in"}, 0.06)
+    .to("#halfR", {xPercent: 70, duration: 0.34, ease: "power2.in"}, 0.06)
+    .to("#glow", {autoAlpha: 0, duration: 0.22}, 0.2)
+    .fromTo("#heroArt", {scale: 1.18}, {scale: 1, duration: 0.5, ease: "power2.out"}, 0.08)
+    .to("#hnames > *", {autoAlpha: 1, y: 0, duration: 0.16, stagger: 0.04, ease: "power2.out"}, 0.4)
+    .to("#heroArt", {scale: 1.05, duration: 0.2}, 0.8);
+  const openAt = f => open.scrollTrigger.start + (open.scrollTrigger.end - open.scrollTrigger.start) * f;
+  openTo = fast => goTo(openAt(fast ? 1 : 0.78), fast ? 0.9 : 2.4);
+  $("openBtn").addEventListener("click", () => doOpen());
+  $("skipBtn").addEventListener("click", () => doOpen(true));
+  open.to("#skipBtn", {autoAlpha: 0, duration: 0.06}, 0);
+  G.from("#seal", {scale: 0.75, autoAlpha: 0, duration: 1.2, ease: "back.out(1.6)", delay: 0.3});
+
+  ST.create({start: () => openAt(0.6), end: "max", toggleClass: {targets: ["#bar", "#flies"], className: "on"}});
+
+  /* 2. each block rises softly into place as it comes up */
+  G.utils.toArray(".rv").forEach(el => {
+    const head = /^H2$/.test(el.tagName) || el.classList.contains("h2s") || el.classList.contains("cap");
+    G.from(el, head ? {autoAlpha: 0, y: 14, filter: "blur(10px)", duration: 1.3, ease: "power2.out", clearProps: "filter", scrollTrigger: {trigger: el, start: "top 90%"}}
+                    : {y: 40, autoAlpha: 0, duration: 1, ease: "power3.out", scrollTrigger: {trigger: el, start: "top 90%"}});
+  });
+  /* the heart draws itself round the wedding date */
+  const hp = document.getElementById("heartPath");
+  if (hp && hp.getTotalLength) { const L = hp.getTotalLength(); G.fromTo(hp, {strokeDasharray: L, strokeDashoffset: L}, {strokeDashoffset: 0, duration: 1.8, ease: "power2.inOut", delay: 0.4, scrollTrigger: {trigger: "#cal", start: "top 70%"}}); }
+  /* the welcome text drifts in word by word, softly out of focus */
+  G.from(".wtext > *", {autoAlpha: 0, y: 16, filter: "blur(8px)", stagger: 0.12, duration: 1, ease: "power2.out", clearProps: "filter", scrollTrigger: {trigger: ".wcard", start: "top 60%"}});
+
+  /* 3. a full-screen scene for each celebration */
+  const scs = G.utils.toArray(".sc"), dots = G.utils.toArray("#dots i");
+  G.set(scs.slice(1), {autoAlpha: 0});
+  const stl = G.timeline({defaults: {ease: "none"}, scrollTrigger: {id: "scenes", trigger: "#scenes", start: "top top", end: () => "+=" + (scs.length - 1) * 100 + "%", pin: true, scrub: sc, anticipatePin: 1,
+    onUpdate: s => { const k = Math.min(scs.length - 1, Math.round(s.progress * (scs.length - 1))); dots.forEach((d, i) => d.classList.toggle("on", i === k)); }}});
+  scs.forEach((s, i) => {
+    const bls = s.querySelectorAll(".fan .bl");
+    G.set(bls, {rotation: 0, svgOrigin: "0 0"});
+    stl.to(bls, {rotation: (k, el) => +el.dataset.a, svgOrigin: "0 0", duration: 0.45, ease: "power2.out"}, i === 0 ? 0 : i - 0.25);
+  });
+  scs.forEach((s, i) => {
+    const img = s.querySelector("img"), card = s.querySelector(".card");
+    stl.fromTo(img, {scale: 1.12}, {scale: 1, duration: 1}, Math.max(0, i - 0.5));
+    if (i > 0) {
+      stl.to(scs[i - 1].querySelector(".card"), {y: -40, autoAlpha: 0, duration: 0.3}, i - 0.6)
+        .to(s, {autoAlpha: 1, duration: 0.4}, i - 0.5)
+        .from(card, {y: 50, autoAlpha: 0, duration: 0.35, ease: "power2.out"}, i - 0.2);
+    }
+  });
+
+  /* 4. the seven vows appear one by one as the gold line grows */
+  G.fromTo("#vfill", {scaleY: 0}, {scaleY: 1, ease: "none", scrollTrigger: {trigger: "#vlist", start: "top 75%", end: "bottom 65%", scrub: sc}});
+  G.utils.toArray(".vow").forEach(el => G.from(el, {x: -24, autoAlpha: 0, duration: 0.8, ease: "power3.out", scrollTrigger: {trigger: el, start: "top 85%"}}));
+
+  /* 5. the venue chandelier drifts, the RSVP card slides out of its envelope */
+  G.fromTo(".vtop img", {yPercent: -6}, {yPercent: 6, ease: "none", scrollTrigger: {trigger: ".vtop", start: "top bottom", end: "bottom top", scrub: sc}});
+  G.fromTo("#rcard", {yPercent: 0}, {yPercent: -70, ease: "power2.out", scrollTrigger: {trigger: "#envl", start: "top 95%", end: "top 35%", scrub: sc}});
+
+  addEventListener("load", () => { ST.refresh(); paintFoil(); });
+}
+}
+</script>
+</body>
+</html>
